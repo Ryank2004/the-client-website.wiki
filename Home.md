@@ -6,8 +6,8 @@ Hierna zijn we alvast begonnen met schetsen te maken voor de start van de websit
 
 # Ontwerp
 Nadat we een beter beeld hadden gekregen over hoe de site in elkaar zou moeten zitten zijn we begonnen met schetsen. Iedereen heeft een paar schetsen gemaakt en uiteindelijk hebben we alle 4 een breakdown schets van onze eigen favoriete schets. Hier zagen we dat iedereen dezelfde indeling had qua header, subnav en main en wisten we dat we voor nu voor dit design wilden gaan.
-<img src="https://github.com/Ryank2004/the-client-website/assets/144009715/267d9c86-db55-4de2-803d-f2ffa76ece18" width="125px" height="125px"/>
-![](https://github.com/Ryank2004/the-client-website/assets/144009715/0bc26fc7-046c-473d-923e-67aaa9b1aa3f) 
+<img src="https://github.com/Ryank2004/the-client-website/assets/144009715/267d9c86-db55-4de2-803d-f2ffa76ece18" width="500px" height="500px"/>
+<img src="https://github.com/Ryank2004/the-client-website/assets/144009715/0bc26fc7-046c-473d-923e-67aaa9b1aa3f" width="500px" height="500px"/>
 
 
 # Bouwen
