@@ -2,7 +2,7 @@
 
 * [Debriefing]()
 
-* [Ontwerp]()
+* [Ontwerp](https://github.com/Ryank2004/the-client-website/wiki/Ontwerp)
 
 * [Analyse](https://github.com/Ryank2004/the-client-website/wiki/Analyse)
 
