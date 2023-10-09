@@ -1,6 +1,6 @@
 # Bouwen
 
-Conventies van Ryan
+[] Conventies van Ryan
 
 2.2.1 Indentation
 
@@ -27,7 +27,7 @@ Use a new line for every block, list, or table element, and indent every such ch
 Use a semicolon after every declaration;
 
 
-Conventies van Zainab
+[] Conventies van Zainab
 
 2.2.1 Indentation
 
@@ -52,3 +52,42 @@ Use a semicolon after every declaration
 4.2.4 Property Name Stops
 
 Use a space after a property name's colon.
+
+[] Conventies van Koen
+
+2.2.1
+Indentation  
+Indent by 2 spaces at a time
+
+2.2.2
+Capitalization
+Use only lowercase
+
+3.1.3 
+Semantics
+Use HTML according to its purpose
+Bijvoorbeeld niet een "div" gebruiken waar je een "a" kan gebruiken
+
+3.1.4
+Multimedia Fallback
+Provide alternative contents for multimedia met een "alt"
+
+3.2.1
+General Formatting
+Use a new line for every block, list, or table element, and indent every such child element
+
+3.2.3
+Html Quotation Marks
+Use double ("") rather than single quotation marks ('') around attribute values
+
+4.1.2
+Class Naming
+Use meaningful or generic class names.
+
+4.1.3 
+Class Name Style
+Use class names that are as short as possible but as long as necessary
+
+4.2.7
+Rule Separation
+Separate rules by new lines
