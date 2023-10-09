@@ -4,14 +4,7 @@
 
 * [Analyse](https://github.com/Ryank2004/the-client-website/wiki/Analyse)
 
-* [Bouwen]()
+* [Bouwen](https://github.com/Ryank2004/the-client-website/wiki/Bouwen)
 
 * [Testen]()
 
-## Navigeer door deze Repository heen.
-
-* [Code]()
-
-* [Issues]()
-
-* [Github Projects]()
