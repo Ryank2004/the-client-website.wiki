@@ -48,3 +48,7 @@ Use a new line for every block, list, or table element and indent every such chi
 4.2.3 Declaration Stops
 
 Use a semicolon after every declaration
+
+4.2.4 Property Name Stops
+
+Use a space after a property name's colon.
