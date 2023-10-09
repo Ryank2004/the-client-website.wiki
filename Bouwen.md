@@ -2,6 +2,10 @@
 
 Conventies van Ryan
 
+2.2.1 Indentation
+
+Indent 2 spaces at a time
+
 2.2.2 Capitalization 
 
 Use lower case only
