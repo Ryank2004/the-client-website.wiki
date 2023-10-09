@@ -30,6 +30,7 @@ Use a semicolon after every declaration;
 Conventies van Zainab
 
 2.2.1 Indentation
+
 Indent by 1 tab
 
 2.2.2 Capitalization
@@ -37,10 +38,13 @@ Indent by 1 tab
 Use lower case only
 
 3.1.2. HTML Validity
+
 Use valid HTML where possible.
 
 3.2.1 General Formatting
+
 Use a new line for every block, list, or table element, and indent every such child element.
 
 4.2.3 Declaration Stops
+
 Use a semicolon after every declaration.
