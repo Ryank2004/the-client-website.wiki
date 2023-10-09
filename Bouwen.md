@@ -33,6 +33,7 @@ Conventies van Zainab
 Indent by 1 tab
 
 2.2.2 Capitalization
+
 Use lower case only
 
 3.1.2. HTML Validity
