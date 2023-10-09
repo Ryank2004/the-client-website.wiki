@@ -27,10 +27,7 @@ Use a new line for every block, list, or table element, and indent every such ch
 Use a semicolon after every declaration;
 
 
-***
-
-
-### Conventies van Zainab
+Conventies van Zainab
 
 2.2.1 Indentation
 Indent by 1 tab
