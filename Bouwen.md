@@ -1,1 +1,23 @@
 # Bouwen
+
+Conventies van Ryan
+
+2.2.2 Capitalization 
+
+Use lower case only
+
+2.3.2 Comments
+
+Explain code as needed, where possible
+
+3.1.3. Semantics
+
+Use HTML according to its purpose
+
+3.2.1 General Formatting
+
+Use a new line for every block, list, or table element, and indent every such child element.
+
+4.2.3 Declaration Stops
+
+Use a semicolon after every declaration;
