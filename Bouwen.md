@@ -1,6 +1,6 @@
 # Bouwen
 
-[] Conventies van Ryan
+## Conventies van Ryan
 
 2.2.1 Indentation
 
@@ -27,7 +27,7 @@ Use a new line for every block, list, or table element, and indent every such ch
 Use a semicolon after every declaration;
 
 
-[] Conventies van Zainab
+## Conventies van Zainab
 
 2.2.1 Indentation
 
@@ -53,7 +53,7 @@ Use a semicolon after every declaration
 
 Use a space after a property name's colon.
 
-[] Conventies van Koen
+## Conventies van Koen
 
 2.2.1
 Indentation  
