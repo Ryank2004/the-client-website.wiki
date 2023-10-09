@@ -31,7 +31,7 @@ Use a semicolon after every declaration;
 
 2.2.1 Indentation
 
-Indent by 1 tab
+Indent by 2 spaces at a time
 
 2.2.2 Capitalization
 
