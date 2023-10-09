@@ -53,6 +53,11 @@ Use a semicolon after every declaration
 
 Use a space after a property name's colon.
 
+4.2.7
+Rule Separation
+
+Separate rules by new lines
+
 ## Conventies van Koen
 
 2.2.1
