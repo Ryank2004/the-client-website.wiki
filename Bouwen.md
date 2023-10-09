@@ -65,29 +65,36 @@ Use only lowercase
 
 3.1.3 
 Semantics
+
 Use HTML according to its purpose
 Bijvoorbeeld niet een "div" gebruiken waar je een "a" kan gebruiken
 
 3.1.4
 Multimedia Fallback
+
 Provide alternative contents for multimedia met een "alt"
 
 3.2.1
 General Formatting
+
 Use a new line for every block, list, or table element, and indent every such child element
 
 3.2.3
 Html Quotation Marks
+
 Use double ("") rather than single quotation marks ('') around attribute values
 
 4.1.2
 Class Naming
+
 Use meaningful or generic class names.
 
 4.1.3 
 Class Name Style
+
 Use class names that are as short as possible but as long as necessary
 
 4.2.7
 Rule Separation
+
 Separate rules by new lines
