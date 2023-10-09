@@ -57,10 +57,12 @@ Use a space after a property name's colon.
 
 2.2.1
 Indentation  
+
 Indent by 2 spaces at a time
 
 2.2.2
 Capitalization
+
 Use only lowercase
 
 3.1.3 
