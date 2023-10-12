@@ -1,4 +1,4 @@
-Op donderdag 12 oktober is er een (online) presentatie gegeven aan de opdrachtgever. Hier is een Figma design gepresenteerd met hoe de lay-out eruit zou komen te zien met de verschillende pagina's en wat hier erin komt te staan. 
+Op donderdag 12 oktober is er een (online) presentatie gegeven aan de opdrachtgever. Hier is een Figma design gepresenteerd met hoe de lay-out eruit zou komen te zien met de verschillende pagina's en wat hier in komt te staan. 
 
 ***
 
