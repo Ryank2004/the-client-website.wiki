@@ -11,6 +11,10 @@ Na het schetsen is er een prototype gemaakt met Figma om een duidelijk beeld te 
 <img width="350" alt="Scherm­afbeelding 2023-10-12 om 17 16 04" src="https://github.com/Ryank2004/the-client-website/assets/144009548/5f691236-c476-4f8f-b2c5-897a1eb36f6c">
 <img width="350" alt="Scherm­afbeelding 2023-10-12 om 17 16 25" src="https://github.com/Ryank2004/the-client-website/assets/144009548/41426bfb-47af-44d6-a0ff-f69fc223972b">
 
+<img width="350" alt="Scherm­afbeelding 2023-10-12 om 17 16 33" src="https://github.com/Ryank2004/the-client-website/assets/144009548/b7f8efd9-2795-4876-b67d-60241eafd0e9">
+<img width="350" alt="Scherm­afbeelding 2023-10-12 om 17 16 42" src="https://github.com/Ryank2004/the-client-website/assets/144009548/6bb9798d-2c6b-4e1d-94cf-17da31ddd43d">
+
+
 
 
 
