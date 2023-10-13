@@ -7,9 +7,13 @@ Nadat we een beter beeld hadden gekregen over hoe de site in elkaar zou moeten z
 
 # Prototype
 Na het schetsen is er een prototype gemaakt met Figma om een duidelijk beeld te krijgen hoe de website eruit komt te zien. Er is ook nagedacht aan de grid layout die gebruikt kan worden tijdens het bouwen van de website. 
+<img width="350" alt="Scherm­afbeelding 2023-10-12 om 17 16 04" src="https://github.com/Ryank2004/the-client-website/assets/144009548/6008a3b5-5771-4829-93fd-6e4fcf996ca0">
+<img width="350" alt="Scherm­afbeelding 2023-10-12 om 17 16 25" src="https://github.com/Ryank2004/the-client-website/assets/1440095
+<img width="350" alt="Scherm­afbeelding 2023-10-12 om 17 16 33" src="https://github.com/Ryank2004/the-client-website/assets/144009548/2b96da96-dd3a-4135-aa01-1777b92c9781">
+<img width="350" alt="Scherm­afbeelding 2023-10-12 om 17 16 33" src="https://github.com/Ryank2004/the-client-website/assets/144009548/71122785-469a-4bea-8f32-c08b002e9aa9">
 
 
-<img width="300" alt="Scherm­afbeelding 2023-10-11 om 12 13 37" src="https://github.com/Ryank2004/the-client-website/assets/144009548/5e17d686-cec9-4821-a07a-2047998a8d08">
-<img width="300" alt="Scherm­afbeelding 2023-10-11 om 12 18 32" src="https://github.com/Ryank2004/the-client-website/assets/144009548/ccf1a926-33df-4f9f-9f28-ecb72895b662">
+
+
 
 
