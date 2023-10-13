@@ -2,7 +2,7 @@
 
 ## Bouwproces
 
-We startten deze sprint met het ontwerpen van een site. Hierna zijn we met zijn allen gaan bouwen. Iemand werkte aan de header, de ander aan de navigatie bar. De taak verdeling kon beter. Na ons gesprek met Myrna bij De Hallen waren we tot de conclusie gekomen opnieuw te beginnen. Zainab heeft een mooi ontwerp gemaakt in Figma en nadat we met zijn allen het een mooi ontwerp vonden zijn we begonnen met bouwen aan de nieuwe versie van de site. Deze nieuwe versie had 4 verschillende pagina's, dus konden we ook een betere taakverdeling maken. Iedereen kon aan een aparte pagina van de site werken. Dit zorgt er dan ook voor dat je geen problemen krijgt wanneer je je project pusht. 
+We starten deze sprint met het ontwerpen van een site. Hierna zijn we met zijn allen gaan bouwen. Iemand werkte aan de header, de ander aan de navigatie bar. De taak verdeling kon beter. Na ons gesprek met Myrna bij De Hallen waren we tot de conclusie gekomen opnieuw te beginnen. Zainab heeft een mooi ontwerp gemaakt in Figma en nadat we met zijn allen het een mooi ontwerp vonden zijn we begonnen met bouwen aan de nieuwe versie van de site. Deze nieuwe versie had 4 verschillende pagina's, dus konden we ook een betere taakverdeling maken. Iedereen kon aan een aparte pagina van de site werken. Dit zorgt er dan ook voor dat je geen problemen krijgt wanneer je je project pusht. 
 
 
 ## Conventies van Ryan
