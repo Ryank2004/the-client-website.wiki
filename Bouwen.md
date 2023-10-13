@@ -58,6 +58,10 @@ Rule Separation
 
 Separate rules by new lines
 
+<img width="300" alt="Scherm­afbeelding 2023-10-12 om 16 22 25" src="https://github.com/Ryank2004/the-client-website/assets/144009548/f1a87b52-81fb-4067-8277-5073b17c3936">
+
+
+
 ## Conventies van Koen
 
 2.2.1
